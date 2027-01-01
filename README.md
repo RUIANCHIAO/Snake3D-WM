@@ -13,8 +13,11 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| `Snake3DWM_v1.39_full.zip` | 运行包：`snake3dwm.exe` + `snake3d.cfg` + `README.txt`（完整使用说明）+ 授权文件 |
+| `Snake3DWM_v1.39_full.zip` | 游戏整包：`snake3dwm.exe` + `snake3d.cfg` + `README.txt`（完整使用说明）+ 授权文件 |
+| `Snake3DWM_v1.39_patch.zip` | 补丁包：只有 `snake3dwm.exe`，已装过旧版时替换用 |
 | `Snake3DWM_v1.39_src.zip` | 源码包：`src/`、`ce/`、`tests/`、`tools/`、构建与打包脚本、验证日志 |
+
+三个包里的 `snake3dwm.exe` 是同一个文件（MD5 `a2648718deb615c5502b08b066c4b85f`，685,056 字节）。
 
 解压运行包里的全部文件到同一个文件夹，运行 `snake3dwm.exe`。主菜单右上角应显示 `v1.39`。
 
@@ -101,6 +104,7 @@ An unofficial, non-commercial, from-scratch software-rendered port of the N-Gage
 | File | Contents |
 | --- | --- |
 | `Snake3DWM_v1.39_full.zip` | Runtime: exe, config, full manual, licenses |
+| `Snake3DWM_v1.39_patch.zip` | Exe only, for upgrading an existing install |
 | `Snake3DWM_v1.39_src.zip` | Source, CE startup/PE packing, tests, build scripts, verification logs |
 
 Extract everything into one folder and run `snake3dwm.exe`.
@@ -112,3 +116,5 @@ Extract everything into one folder and run `snake3dwm.exe`.
 **Status** — Host regressions, control-geometry sweeps, loopback network tests and ARM instruction-simulation runs pass. **Not** validated on physical Windows Mobile hardware. Original game assets are not included or extracted; all art and audio are independent re-implementations.
 
 **Disclaimer** — Not affiliated with, endorsed by, or licensed from Nokia or IOMO Studio. *Snakes* / *Snakes Subsonic* and related marks belong to their respective owners.
+
+> （注：部分内容由豆包 AI 生成）
