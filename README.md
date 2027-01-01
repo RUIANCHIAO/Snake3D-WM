@@ -116,5 +116,3 @@ Extract everything into one folder and run `snake3dwm.exe`.
 **Status** — Host regressions, control-geometry sweeps, loopback network tests and ARM instruction-simulation runs pass. **Not** validated on physical Windows Mobile hardware. Original game assets are not included or extracted; all art and audio are independent re-implementations.
 
 **Disclaimer** — Not affiliated with, endorsed by, or licensed from Nokia or IOMO Studio. *Snakes* / *Snakes Subsonic* and related marks belong to their respective owners.
-
-> （注：部分内容由豆包 AI 生成）
