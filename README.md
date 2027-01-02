@@ -3,7 +3,7 @@
 把塞班 S60v3（N-Gage，2006）的《Snakes Subsonic / 贪吃蛇 3D》搬到 **Windows Mobile 5.0–6.5** 的软渲染重制版。
 原生 C + 自写软渲染 3D，单 exe，只静态导入 `coredll.dll`；触屏 Pocket PC 与带硬键的 Professional 机型都能玩。
 
-![游戏截图](游戏截图.png)
+![游戏截图](IMG_20270102_024822.png)
 
 > 非官方、非商业的技术移植实验，与 Nokia、IOMO Studio 无关，**不含任何原版游戏资源**（模型、贴图、关卡数据、`.adp` 音效均未提取，游戏内音频为本项目自行合成）。
 
